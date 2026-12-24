@@ -18,7 +18,7 @@ The Kansas City Short Term Rental Alliance (KCSTRA), in partnership with the Mis
 
 Our message is simple: A residential home should remain residential regardless of the length of stay.
 
-Several Missouri county assessors have begun reclassifying short-term rentals as commercial property. Changing the assessment percentage from 19% to 32% can result in a nearly 70% increase in property taxes, even without an increase in the property's market value.
+Several Missouri county assessors have begun reclassifying short-term rentals as commercial property. Changing the assessment percentage from 19% to 32% can result in a nearly 70% increase in property taxes, even without an increase in the property’s market value.
 
 Unlike short-term rentals, single-family homes used as long-term rentals are not being targeted for commercial reclassification simply because they generate rental income. We believe short-term rental owners deserve the same fair and consistent treatment.
 
@@ -30,11 +30,9 @@ While we have not yet succeeded in getting our legislation signed into law, we h
 
 2026 Legislative Session: Our second attempt brought us even closer to success. Legislation containing our STR property tax provisions received overwhelming support in both chambers:
 
-Senate Bill 1066 passed the Senate 30–3.
-
-House Bill 1768 passed the House 110–35.
-
-An amended version of HB 1768 passed the Senate 27–0 on the final day of the session.
+- Senate Bill 1066 passed the Senate 30–3.
+- House Bill 1768 passed the House 110–35.
+- An amended version of HB 1768 passed the Senate 27–0 on the final day of the session.
 
 We also gained additional legislative supporters, and the hotel lobby moved from opposition to a neutral position. Unfortunately, our legislation became entangled in broader, more controversial property tax reform measures and did not make it across the finish line.
 
@@ -42,55 +40,48 @@ We also gained additional legislative supporters, and the hotel lobby moved from
 
 Three bills addressing our property tax classification issue have already been prefiled for the 2027 legislative session:
 
-SB 120 – Senator Ben Brown (R)
-
-SB 359 – Senator Maggie Nurrenbern (D)
-
-HB 322 – Representative Jeff Vernetti (R)
+- SB 120 – Senator Ben Brown (R)
+- SB 359 – Senator Maggie Nurrenbern (D)
+- HB 322 – Representative Jeff Vernetti (R)
 
 We are encouraged by the continued bipartisan support and the relationships we have developed with legislators over the past two years.
 
-This legislation is about protecting small, local property owners, supporting Missouri's tourism economy and ensuring fair and consistent property taxation across the state.
+This legislation is about protecting small, local property owners, supporting Missouri’s tourism economy and ensuring fair and consistent property taxation across the state.
 
-Take Action – Contact Your Legislators!
+More info and links to the bills here - [https://movha.org/bills/](https://movha.org/bills/)
+
+Take Action – Contact Your Legislators Today!
 
 We need your help! MOVHA has developed an easy-to-use online advocacy tool that allows you to contact your state legislators in just a few minutes.
 
 Simply visit [movha.org/act](http://movha.org/act), enter your address and use the tool to send letters to your legislators asking them to support this important legislation.
 
-Please note: The advocacy tool will go live after the first of the year, once the new Missouri legislature is seated.
-
-Please share the link with fellow property owners, family, friends and the local businesses that benefit from Missouri's short-term rental industry.
+Please share the link with fellow property owners, family, friends and the local businesses that benefit from Missouri’s short-term rental industry.
 
 You do not need to be a member of KCSTRA or MOVHA to participate.
 
 Join Us in Jefferson City – February 10–11, 2027
 
-One of the most effective ways to support our legislative efforts is to meet with our elected officials in person. We encourage everyone to attend MOVHA's annual Lobby Day and Education Conference.
+One of the most effective ways to support our legislative efforts is to meet with our elected officials in person. We encourage everyone to attend MOVHA’s annual Lobby Day and Education Conference.
 
 Wednesday, February 10 – Lobby Day
 
-Missouri State Capitol
-
-9:00 a.m.–3:00 p.m.
-
-Meet with state legislators, share your story and connect with fellow STR owners.
-
-Free to attend, with lunch provided. Advance registration is requested.
+- Missouri State Capitol
+- 9:00 a.m.–3:00 p.m.
+- Meet with state legislators, share your story and connect with fellow STR owners.
+- Free to attend, with lunch provided. Advance registration is requested.
 
 Thursday, February 11 – Education Day
 
-The Millbottom, Jefferson City
+- The Millbottom, Jefferson City
+- 10:00 a.m.–5:00 p.m.
+- Learn from industry experts, explore regulatory and hospitality topics, hear the latest Missouri tourism insights and network with hosts from across the state.
 
-10:00 a.m.–5:00 p.m.
+[Learn more and register for the MOVHA Annual Event.](https://movha.org/events/annual/)
 
-Learn from industry experts, explore regulatory and hospitality topics, hear the latest Missouri tourism insights and network with hosts from across the state.
+Let’s Make 2027 Our Year!
 
-Learn more and register for the MOVHA Annual Event.
-
-Let's Make 2027 Our Year!
-
-We have spent the past two years building relationships, educating legislators and demonstrating the importance of short-term rentals to Missouri's economy.
+We have spent the past two years building relationships, educating legislators and demonstrating the importance of short-term rentals to Missouri’s economy.
 
 We have come incredibly close to success, but we cannot do this without the continued involvement of our STR community.
 
