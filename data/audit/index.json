@@ -1,5 +1,36 @@
 [
  {
+  "date": "2026-12-24",
+  "file": "2026-12-24.json",
+  "listings": 1321,
+  "hosts": 691,
+  "problems": 510,
+  "strong": 205,
+  "permitted": 643,
+  "worldCup": 71,
+  "hotel": 165,
+  "registry": 961,
+  "byCat": {
+   "Permit issued (registry lag)": 6,
+   "Currently permitted, listing shows old number": 295,
+   "Active permit (prefix differs)": 39,
+   "Hotel room, claims exempt": 165,
+   "Cites an expired permit": 89,
+   "Active permit": 303,
+   "Cites a non-existent permit": 96,
+   "World Cup permit, expired": 62,
+   "One registration, multiple units": 70,
+   "Cites a denied permit": 27,
+   "Claims exempt": 48,
+   "Invalid value": 59,
+   "City status: Cancelled": 2,
+   "Exceeds building density limit": 7,
+   "Cites a permit for a different property": 10,
+   "City status: Hold": 1,
+   "No registration section": 42
+  }
+ },
+ {
   "date": "2026-12-21",
   "file": "2026-12-21.json",
   "listings": 1321,
